@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500&family=Fira+Sans:wght@400;500&family=Ubuntu:wght@400;500&family=Oxygen:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/css/style.css">
+    <script src="static/js/script.js" defer></script>
+</head>
+<body>
+    <div class="auth-form">
+        <div id="logo">
+            <img src="static/images/telegram.svg" alt="Telegram" class="logo">
+        </div>
+
+        <h1>Telegram</h1>
+        <p class="note">Please confirm your country code and enter your phone number.</p>
+
+        <form class="form" action="">
+            <div class="DropdownMenu CountryCodeInput">
+                <div class="input-group">
+                    <input class="form-control" type="text" id="sign-in-phone-code" autocomplete="off" placeholder=" ">
+                    <label for="sign-in-phone-code">Country</label>
+                    <i class="css-icon-down">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M4 9L12 17L20 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"/>
+                        </svg>
+                    </i>
+                </div>
+                <div class="Menu compact CountryCodeInput">
+                    <div role="presentation" class="bubble menu-container custom-scroll opacity-transition fast left top not-open not-shown">
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-group with-label">
+                <input class="form-control" type="text" id="sign-in-phone-number" dir="auto" inputmode="tel" aria-label="Your phone number" placeholder=" " autocomplete="off">
+                <label for="sign-in-phone-number">Your phone number</label>
+            </div>
+
+            <label class="Checkbox">
+                <input type="checkbox" id="sign-in-keep-session" checked>
+                <div class="Checkbox-main">
+                    <div class="checkbox-icon">
+                        <svg class="checkbox-check" width="16" height="14" viewBox="0 0 16 14" fill="none">
+                            <path d="M1 8L5 12L14.5 2.5" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+                        </svg>
+                    </div>
+                    <span class="label" dir="auto">Keep me signed in</span>
+                </div>
+            </label>
+
+            <button type="button" id="next-button" class="Button auth-button primary" style="display: none;">
+                NEXT
+                <div class="ripple-container"></div>
+            </button>
+
+            <button type="button" id="qr-button" class="Button auth-button default primary text has-ripple">
+                LOG IN BY QR CODE
+                <div class="ripple-container"></div>
+            </button>
+        </form>
+    </div>
+</body>
+</html>
